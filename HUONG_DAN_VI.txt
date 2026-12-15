@@ -1,0 +1,26 @@
+IPHONE CLEANER PRO — WEBSITE SAFARI
+
+Nội dung:
+- index.html: ứng dụng web chính.
+- manifest.webmanifest và sw.js: hỗ trợ cài kiểu PWA khi website được lưu trữ trên HTTPS.
+
+Dùng thử:
+1. Giải nén ZIP.
+2. Đưa toàn bộ 3 tệp lên một dịch vụ lưu trữ website có HTTPS (ví dụ GitHub Pages hoặc hosting HTTPS).
+3. Mở đường dẫn website bằng Safari trên iPhone.
+4. Chọn ảnh/video bằng nút "Chọn ảnh và video", sau đó nhấn "Phân tích tệp đã chọn".
+5. Với danh bạ: xuất danh bạ thành tệp VCF rồi nhập ở mục Danh bạ trùng lặp.
+
+Thêm vào Màn hình chính:
+Safari > Chia sẻ > Thêm vào Màn hình chính > Thêm.
+
+Giới hạn:
+- Không thể tự quét toàn bộ iPhone; người dùng phải chọn các tệp.
+- Không thể xóa trực tiếp tệp gốc trong Photos từ Safari. Công cụ chỉ bỏ mục khỏi danh sách tạm; hãy tự xóa tệp trong ứng dụng Ảnh nếu đã kiểm tra.
+- Không thể xóa cache/RAM hay dữ liệu riêng của app khác.
+- Dung lượng website được báo là dung lượng website, không phải dung lượng toàn iPhone.
+- Nhóm ảnh trùng được xác định bằng SHA-256 của tệp đã chọn; nếu iOS chỉ cung cấp bản chuyển đổi khác nhau thì có thể không phát hiện là cùng một ảnh.
+- Dữ liệu xử lý ở trình duyệt, không gửi lên máy chủ.
+- Chức năng SHA-256 cần HTTPS hoặc localhost.
+
+Đây là ứng dụng web tĩnh, không cần backend, không thu thập dữ liệu người dùng.
