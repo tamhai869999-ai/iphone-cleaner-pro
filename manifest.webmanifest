@@ -1,0 +1,9 @@
+{
+  "name": "iPhone Cleaner Pro",
+  "short_name": "Cleaner Pro",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#071326",
+  "theme_color": "#071326",
+  "description": "Công cụ kiểm tra ảnh, video và danh bạ trùng lặp trên iPhone."
+}

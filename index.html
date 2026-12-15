@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#071326">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Cleaner Pro">
+<link rel="manifest" href="manifest.webmanifest">
+<title>iPhone Cleaner Pro</title>
+<style>
+:root{color-scheme:dark;--bg:#071326;--panel:#101f38;--panel2:#142744;--text:#f4f8ff;--muted:#9db0ca;--cyan:#45d7f5;--purple:#8c7bff;--red:#ff647c;--green:#50d6a0}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% 0%,#172e59 0,transparent 35%),var(--bg);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--text);padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+button,input{font:inherit}button{cursor:pointer}.app{max-width:760px;margin:auto;padding:16px 16px 100px}.top{display:flex;align-items:center;gap:12px;margin:5px 0 20px}.logo{width:46px;height:46px;border-radius:15px;background:linear-gradient(135deg,#39d8ef,#8174ff);display:grid;place-items:center;font-size:23px;box-shadow:0 8px 25px #3dd6f533}.brand{font-weight:800;font-size:18px}.sub{font-size:10px;letter-spacing:1.8px;color:var(--cyan);margin-top:3px}.spacer{flex:1}.iconbtn{border:1px solid #ffffff20;background:#ffffff0c;color:white;border-radius:13px;padding:10px}
+.hero{border-radius:25px;padding:21px;background:linear-gradient(130deg,#087c9b,#3e3b99);box-shadow:0 18px 38px #0004;margin-bottom:18px}.eyebrow{font-size:11px;letter-spacing:1.2px;color:#d6faff;font-weight:700}.heroNum{font-size:36px;font-weight:850;margin:8px 0}.hero p{color:#e0f6ff;font-size:13px;line-height:1.5;margin:0 0 16px}.primary{border:0;background:#f7fcff;color:#10213b;font-weight:800;border-radius:14px;padding:13px 18px}.secondary{border:1px solid #ffffff25;background:#ffffff0c;color:white;border-radius:13px;padding:11px 14px;font-weight:700}.sectionhead{display:flex;justify-content:space-between;align-items:center;margin:22px 2px 11px;font-size:12px;letter-spacing:1.2px;color:#a9bdd8;font-weight:800}.grid{display:grid;grid-template-columns:1fr 1fr;gap:11px}.tile{border:1px solid #ffffff12;background:linear-gradient(145deg,#132744,#0d1c33);border-radius:18px;padding:15px;min-height:115px;text-align:left;color:white}.tile .ico{font-size:21px}.tile strong{display:block;font-size:23px;margin:8px 0 2px}.tile small{color:var(--muted)}.panel{background:#0f2039;border:1px solid #ffffff12;border-radius:18px;padding:15px;margin:12px 0}.note{font-size:12px;color:var(--muted);line-height:1.55}.notice{border-left:3px solid var(--cyan);background:#102d43;padding:12px;border-radius:10px;color:#d8f5ff;font-size:12px;line-height:1.5;margin:14px 0}.actions{display:flex;gap:9px;flex-wrap:wrap}.actions button{flex:1;min-width:130px}.filepick{display:block;background:#162d4c;border:1px dashed #4b83aa;border-radius:14px;padding:14px;text-align:center;color:#d9f6ff;font-weight:700;margin:10px 0}.filepick input{display:none}.progress{height:7px;background:#ffffff15;border-radius:99px;overflow:hidden;margin:12px 0}.progress span{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--cyan),var(--purple));transition:width .2s}.item{display:flex;gap:10px;align-items:center;padding:11px 0;border-bottom:1px solid #ffffff10}.item:last-child{border:0}.thumb{width:45px;height:45px;border-radius:10px;background:#203858;display:grid;place-items:center;overflow:hidden;flex:none}.thumb img{width:100%;height:100%;object-fit:cover}.itemmain{min-width:0;flex:1}.itemmain b{display:block;font-size:13px;overflow-wrap:anywhere}.itemmain small{color:var(--muted);font-size:11px}.tag{font-size:10px;border-radius:30px;padding:5px 8px;background:#24405d;color:#bfeeff}.check{accent-color:#44d8f5;width:19px;height:19px}.danger{background:#9d2942;color:white;border:0;border-radius:13px;padding:13px;font-weight:800}.tabbar{position:fixed;bottom:0;left:0;right:0;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#071326ed;backdrop-filter:blur(18px);border-top:1px solid #ffffff12;display:flex;justify-content:center;z-index:5}.tabs{width:min(760px,100%);display:flex}.tab{flex:1;background:none;border:0;color:#8da2bf;font-size:10px;padding:5px}.tab span{display:block;font-size:19px;margin-bottom:4px}.tab.active{color:var(--cyan)}.screen{display:none}.screen.active{display:block}.empty{padding:20px;text-align:center;color:#91a8c5;font-size:13px}.toast{position:fixed;left:16px;right:16px;bottom:88px;background:#173451;border:1px solid #4a789a;padding:13px;border-radius:13px;display:none;z-index:9;font-size:13px}.pill{display:inline-block;padding:4px 8px;border-radius:99px;background:#183b4e;color:#8cecff;font-size:10px}
+@media(min-width:600px){.app{padding-top:25px}.grid{grid-template-columns:repeat(4,1fr)}}
+</style>
+</head>
+<body>
+<main class="app">
+<header class="top">
+ <div class="logo">✦</div><div><div class="brand">iPhone Cleaner Pro</div><div class="sub">DỌN DẸP THÔNG MINH</div></div>
+ <div class="spacer"></div><button class="iconbtn" id="refresh" aria-label="Làm mới">↻</button>
+</header>
+
+<section id="home" class="screen active">
+ <div class="hero">
+  <div class="eyebrow">BẢNG ĐIỀU KHIỂN DỌN DẸP</div>
+  <div class="heroNum" id="totalSize">0 B</div>
+  <p id="heroDesc">Chưa có tệp nào được chọn để phân tích. Chọn ảnh hoặc video trong thư viện để bắt đầu.</p>
+  <button class="primary" onclick="go('clean')">⌕　Bắt đầu quét</button>
+ </div>
+ <div class="sectionhead">TỔNG QUAN KẾT QUẢ <span class="pill" id="scanState">CHƯA QUÉT</span></div>
+ <div class="grid">
+  <button class="tile" onclick="go('clean')"><span class="ico">🖼️</span><strong id="photoCount">0</strong><small>Ảnh đã chọn</small></button>
+  <button class="tile" onclick="go('clean')"><span class="ico">🎬</span><strong id="videoCount">0</strong><small>Video đã chọn</small></button>
+  <button class="tile" onclick="go('clean')"><span class="ico">📦</span><strong id="largeCount">0</strong><small>Video từ 100 MB</small></button>
+  <button class="tile" onclick="go('clean')"><span class="ico">♻️</span><strong id="dupeCount">0</strong><small>Tệp trùng nội dung</small></button>
+ </div>
+ <div class="sectionhead">CÔNG CỤ DỌN DẸP</div>
+ <div class="panel">
+  <div class="item"><div class="thumb">🖼️</div><div class="itemmain"><b>Kiểm tra ảnh và video</b><small>Chọn tệp trực tiếp từ thư viện iPhone</small></div><span class="tag">Photo</span></div>
+  <div class="item"><div class="thumb">👥</div><div class="itemmain"><b>Kiểm tra danh bạ trùng</b><small>Nhập tệp danh bạ .vcf</small></div><span class="tag">VCF</span></div>
+  <div class="item"><div class="thumb">📊</div><div class="itemmain"><b>Dung lượng website</b><small id="siteStorage">Đang kiểm tra bộ nhớ website…</small></div><span class="tag">Safari</span></div>
+ </div>
+ <div class="notice">🔒 Riêng tư: việc phân tích ảnh/video diễn ra ngay trên trình duyệt. Tệp không được tải lên máy chủ.</div>
+</section>
+
+<section id="clean" class="screen">
+ <div class="sectionhead">QUÉT ẢNH VÀ VIDEO</div>
+ <div class="panel">
+  <b>Chọn dữ liệu từ iPhone</b>
+  <p class="note">Safari chỉ cho phép ứng dụng xem những tệp bạn tự chọn. Có thể chọn nhiều ảnh/video trong một lần.</p>
+  <label class="filepick">＋　Chọn ảnh và video<input id="mediaInput" type="file" accept="image/*,video/*" multiple></label>
+  <div class="actions"><button class="secondary" id="analyzeBtn">⌕　Phân tích tệp đã chọn</button><button class="secondary" id="clearBtn">Bỏ lựa chọn</button></div>
+  <div class="progress"><span id="progressBar"></span></div><div class="note" id="progressText">Chưa bắt đầu phân tích.</div>
+ </div>
+ <div class="sectionhead">KẾT QUẢ PHÂN TÍCH <span id="resultCount">0 mục</span></div>
+ <div class="panel" id="mediaResults"><div class="empty">Chưa có kết quả. Hãy chọn ảnh/video rồi nhấn phân tích.</div></div>
+ <div class="actions"><button class="secondary" id="selectAllBtn">Chọn tất cả mục gợi ý</button><button class="danger" id="removeBtn">Bỏ khỏi danh sách</button></div>
+ <p class="note">“Bỏ khỏi danh sách” chỉ xóa lựa chọn khỏi phiên làm việc này, KHÔNG xóa tệp gốc trong ứng dụng Ảnh. Để giải phóng dung lượng, hãy mở Ảnh và tự xóa các mục đã kiểm tra.</p>
+ <div class="sectionhead">DANH BẠ TRÙNG LẶP</div>
+ <div class="panel">
+  <p class="note">Xuất danh bạ từ iPhone dưới dạng tệp .vcf rồi chọn ở đây. Website sẽ nhóm các số điện thoại giống nhau để bạn kiểm tra.</p>
+  <label class="filepick">＋　Chọn tệp danh bạ .VCF<input id="vcfInput" type="file" accept=".vcf,text/vcard"></label>
+  <div id="contactResults" class="empty">Chưa nhập danh bạ.</div>
+ </div>
+</section>
+
+<section id="about" class="screen">
+ <div class="sectionhead">THÔNG TIN VÀ QUYỀN RIÊNG TƯ</div>
+ <div class="panel">
+  <h3>iPhone Cleaner Pro</h3><p class="note">Phiên bản website chạy trên Safari. Không yêu cầu tài khoản, không gửi dữ liệu lên máy chủ.</p>
+  <div class="notice">Giới hạn iOS: website không thể quét toàn bộ bộ nhớ iPhone, đọc dữ liệu riêng của ứng dụng khác, dọn RAM/cache của ứng dụng khác hoặc tự xóa ảnh gốc khỏi thư viện Ảnh.</div>
+  <p class="note">Ảnh trùng được xác định bằng SHA-256 trên chính các tệp đã chọn. Ảnh chụp màn hình không được nhận diện chắc chắn qua trình duyệt vì Safari không cung cấp đầy đủ metadata thư viện ảnh.</p>
+  <p class="note">Dung lượng website là phần lưu trữ của website này, không phải tổng dung lượng iPhone.</p>
+  <button class="secondary" id="installHelp">Cách thêm vào Màn hình chính</button>
+ </div>
+ <div class="panel"><b>Cách sử dụng</b><ol class="note"><li>Mở website bằng Safari trên iPhone.</li><li>Chọn ảnh/video muốn kiểm tra.</li><li>Nhấn Phân tích để tìm tệp trùng và video lớn.</li><li>Xem lại từng mục; tự xóa tệp gốc trong ứng dụng Ảnh nếu muốn.</li><li>Với danh bạ, xuất file VCF rồi nhập vào công cụ danh bạ.</li></ol></div>
+</section>
+</main>
+<nav class="tabbar"><div class="tabs">
+ <button class="tab active" data-tab="home"><span>⌂</span>Tổng quan</button>
+ <button class="tab" data-tab="clean"><span>✦</span>Dọn dẹp</button>
+ <button class="tab" data-tab="about"><span>⚙</span>Thông tin</button>
+</div></nav>
+<div class="toast" id="toast"></div>
+<script>
+const $=id=>document.getElementById(id);
+let chosen=[], results=[], selected=new Set();
+function go(id){document.querySelectorAll('.screen').forEach(s=>s.classList.toggle('active',s.id===id));document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('active',t.dataset.tab===id));window.scrollTo({top:0,behavior:'smooth'});}
+document.querySelectorAll('.tab').forEach(t=>t.addEventListener('click',()=>go(t.dataset.tab)));
+function fmt(n){if(!Number.isFinite(n))return '0 B';let u=['B','KB','MB','GB','TB'],i=0;while(n>=1024&&i<u.length-1){n/=1024;i++}return `${n.toFixed(i?1:0)} ${u[i]}`}
+function toast(s){$('toast').textContent=s;$('toast').style.display='block';setTimeout(()=>$('toast').style.display='none',3300)}
+async function storageInfo(){try{let e=await navigator.storage.estimate();$('siteStorage').textContent=`Website đang dùng ${fmt(e.usage||0)} / ${fmt(e.quota||0)}`}catch{$('siteStorage').textContent='Trình duyệt không cung cấp số liệu'}}
+function updateStats(){
+ let total=chosen.reduce((a,f)=>a+f.size,0), pics=chosen.filter(f=>f.type.startsWith('image/')).length, vids=chosen.filter(f=>f.type.startsWith('video/')).length;
+ $('totalSize').textContent=fmt(total);$('heroDesc').textContent=`${chosen.length} tệp đã chọn • ${pics} ảnh • ${vids} video. Dung lượng tính trên các tệp bạn đã chọn.`;
+ $('photoCount').textContent=pics;$('videoCount').textContent=vids;$('largeCount').textContent=results.filter(x=>x.large).length;$('dupeCount').textContent=results.filter(x=>x.duplicate).length;$('scanState').textContent=results.length?'ĐÃ PHÂN TÍCH':'CHƯA QUÉT';
+}
+$('mediaInput').addEventListener('change',e=>{chosen=[...e.target.files];results=[];selected.clear();updateStats();$('mediaResults').innerHTML='<div class="empty">Đã nhận '+chosen.length+' tệp. Nhấn Phân tích tệp đã chọn.</div>';toast('Đã chọn '+chosen.length+' tệp.');});
+async function digest(file){if(!crypto.subtle)throw new Error('Trình duyệt cần HTTPS để phân tích SHA-256');let buf=await file.arrayBuffer();let hash=await crypto.subtle.digest('SHA-256',buf);return [...new Uint8Array(hash)].map(x=>x.toString(16).padStart(2,'0')).join('')}
+$('analyzeBtn').onclick=async()=>{
+ if(!chosen.length){toast('Bạn hãy chọn ảnh hoặc video trước.');return}
+ results=[];selected.clear();$('analyzeBtn').disabled=true;$('progressText').textContent='Đang phân tích tệp…';
+ let hashes=new Map();
+ for(let i=0;i<chosen.length;i++){
+  const f=chosen[i];let hash='';
+  try{hash=await digest(f)}catch(err){toast(err.message);break}
+  let duplicate=hashes.has(hash);if(!duplicate)hashes.set(hash,i);
+  results.push({file:f,index:i,hash,duplicate,large:f.type.startsWith('video/')&&f.size>=100*1024*1024,first:hashes.get(hash)});
+  $('progressBar').style.width=((i+1)/chosen.length*100)+'%';$('progressText').textContent=`Đã phân tích ${i+1}/${chosen.length}: ${f.name}`;
+ }
+ renderResults();$('analyzeBtn').disabled=false;updateStats();$('progressText').textContent=`Hoàn tất ${results.length} tệp.`;
+};
+function renderResults(){
+ $('resultCount').textContent=results.length+' mục';
+ if(!results.length){$('mediaResults').innerHTML='<div class="empty">Không có kết quả.</div>';return}
+ $('mediaResults').innerHTML='';
+ results.forEach((r,i)=>{
+  let row=document.createElement('div');row.className='item';
+  let th=document.createElement('div');th.className='thumb';th.textContent=r.file.type.startsWith('video/')?'🎬':'🖼️';
+  if(r.file.type.startsWith('image/')){let img=document.createElement('img');img.src=URL.createObjectURL(r.file);th.textContent='';th.append(img)}
+  let main=document.createElement('div');main.className='itemmain';let b=document.createElement('b');b.textContent=r.file.name;let sm=document.createElement('small');sm.textContent=fmt(r.file.size)+' • '+(r.file.type||'Không rõ định dạng');main.append(b,sm);
+  let tags=document.createElement('div');tags.style.display='flex';tags.style.gap='4px';tags.style.flexWrap='wrap';
+  if(r.duplicate){let t=document.createElement('span');t.className='tag';t.textContent='Trùng nội dung';tags.append(t)}
+  if(r.large){let t=document.createElement('span');t.className='tag';t.textContent='Video lớn';tags.append(t)}
+  main.append(tags);
+  let cb=document.createElement('input');cb.type='checkbox';cb.className='check';cb.checked=selected.has(i);cb.setAttribute('aria-label','Chọn '+r.file.name);cb.onchange=()=>cb.checked?selected.add(i):selected.delete(i);
+  row.append(th,main,cb);$('mediaResults').append(row);
+ });
+}
+$('selectAllBtn').onclick=()=>{results.forEach((r,i)=>{if(r.duplicate||r.large)selected.add(i)});renderResults();toast('Đã chọn các mục trùng hoặc video lớn để bạn xem lại.')};
+$('removeBtn').onclick=()=>{if(!selected.size){toast('Chưa chọn mục nào.');return}let n=selected.size;chosen=chosen.filter((f,i)=>!selected.has(i));selected.clear();results=[];$('mediaInput').value='';$('mediaResults').innerHTML='<div class="empty">Danh sách đã được làm mới. Tệp gốc không bị xóa.</div>';$('progressBar').style.width='0%';updateStats();toast(`Đã bỏ ${n} mục khỏi danh sách tạm.`)};
+$('clearBtn').onclick=()=>{chosen=[];results=[];selected.clear();$('mediaInput').value='';$('mediaResults').innerHTML='<div class="empty">Đã xóa danh sách tạm.</div>';$('progressBar').style.width='0%';updateStats()};
+function parseVCF(text){
+ let cards=text.replace(/\r/g,'').split(/BEGIN:VCARD/i).slice(1).map(x=>x.split(/END:VCARD/i)[0]);let contacts=[];
+ for(let c of cards){let name=(c.match(/^FN[^:]*:(.*)$/mi)||[])[1]||'';let tels=[...c.matchAll(/^TEL[^:]*:(.*)$/gmi)].map(m=>m[1].trim());tels.forEach(t=>contacts.push({name:name.trim()||'Không có tên',phone:t,normal:t.replace(/[^\d+]/g,'')}))}
+ return contacts;
+}
+$('vcfInput').addEventListener('change',async e=>{
+ let f=e.target.files[0];if(!f)return;let text=await f.text();let cs=parseVCF(text),map=new Map();
+ cs.forEach(c=>{let k=c.normal.replace(/^\+?84/,'0');if(k.length>=7){if(!map.has(k))map.set(k,[]);map.get(k).push(c)}});
+ let groups=[...map.values()].filter(g=>g.length>1);let host=$('contactResults');host.innerHTML='';
+ if(!groups.length){host.textContent=`Đã đọc ${cs.length} số điện thoại. Không tìm thấy số trùng.`;return}
+ groups.forEach(g=>{let box=document.createElement('div');box.className='itemmain panel';let title=document.createElement('b');title.textContent=`${g.length} liên hệ có số giống nhau`;box.append(title);g.forEach(c=>{let p=document.createElement('p');p.className='note';p.textContent=`${c.name} — ${c.phone}`;box.append(p)});host.append(box)});
+ let note=document.createElement('p');note.className='note';note.textContent=`Tìm thấy ${groups.length} nhóm cần kiểm tra. Website không tự thay đổi danh bạ.`;host.append(note);
+});
+$('refresh').onclick=()=>{storageInfo();toast('Đã cập nhật thông tin website.')};
+$('installHelp').onclick=()=>alert('Trên iPhone: mở bằng Safari → nhấn nút Chia sẻ → chọn Thêm vào MH chính → nhấn Thêm. Nếu chưa thấy, cuộn danh sách chia sẻ xuống.');
+if('serviceWorker' in navigator && location.protocol.startsWith('http'))window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
+storageInfo();updateStats();
+</script>
+</body></html>
